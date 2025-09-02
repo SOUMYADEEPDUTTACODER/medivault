@@ -1,0 +1,62 @@
+# Node / Expo
+project/node_modules/
+project/.expo/
+project/.expo-shared/
+project/.cache/
+project/.turbo/
+project/dist/
+project/build/
+project/web-build/
+project/.next/
+
+# Logs
+**/npm-debug.log*
+**/yarn-debug.log*
+**/yarn-error.log*
+**/pnpm-debug.log*
+**/expo*.log
+
+# Environment / Secrets
+**/.env
+**/.env.*
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.vscode/
+.idea/
+*.code-workspace
+
+# Expo assets cache
+project/.expo/web/cache/
+
+# React Native / Android / iOS (if added later)
+android/
+ios/
+*.keystore
+*.jks
+
+# Python / Flask
+venv/
+backend/__pycache__/
+**/__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# Uploads (optional: keep in repo root if you do not want to commit user files)
+backend/uploads/
+
+# Coverage / Testing
+.coverage
+.pytest_cache/
+coverage/
+
+# Misc
+*.log
